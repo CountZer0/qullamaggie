@@ -12,6 +12,7 @@ Quotes are exact. Stream/interview quotes come from auto-captions, so casing and
 - Price action rules: "in trading price action eventually trumps the most well thought out and reasonable thesis or opinion because that is what pays." (X, 2021-07-15). On stream (2022): "95% my trading is the price action". (Fundamentals still matter to me as "fuel" — see below.)
 - The timeframe should fit the person: "the timeframe or strategy that will generate you the best returns is the one that fits your personailty and circumstances." (X, 2021-04-06)
 - Trading vs investing are different mindsets: "we are here we we only rent these stocks they're just pieces of paper" and "do not mix trading and investings two different things" (streams, 2020-12-18 and 2021-02-18).
+- The method has to fit you: "Many people use systems and methods that work but still lose money because they don't work for them. The methodology you use not only has to have an edge, but it also has to fit your personality and beliefs." (Market Wizards, 2026) Nothing here is original: "I don't think I have ever had an original trading realization. All I have done is make what I have learned from others work for me." (Market Wizards, 2026)
 
 ## Breakouts
 - Leaders move in stair steps: "they tend to move in stair steps. Meaning they will make a 20-50%+ move, pull back and go sideways for a while, then make another move." (blog, 2021-01-08)
@@ -34,6 +35,7 @@ Quotes are exact. Stream/interview quotes come from auto-captions, so casing and
 - Why I like it: "EP is the most infrequent … the one you can get the best risk/reward, and they mostly occur during a concentrated period of 3-4 weeks every quarter" (blog, 2021-11-02). "probably one of the probably the best setup for most people" (stream, 2023-06-09).
 - Learning curve: "It will take you 3-4 earnings seasons to get good at trading EP, 5-6 if you are a moron. For me it probably took 7 or 8 earnings seasons." (blog, 2021-11-02)
 - Biotech: buy after the binary event, not before. "Always that extra risk with small bios. Best to buy small bios on EP/after binary events." (X, 2024-07-19). "Small one trick pony biotechs … can gap down 90%." (X, 2022-10-27)
+- In one line: "The three ingredients for an episodic pivot are a major news item, a big gap up, and a huge increase in volume. When all three conditions are met, a stock can experience an explosive price move, especially in a bull market environment." (Market Wizards, 2026)
 
 ## Parabolic shorts (and parabolic longs)
 - "Think of stocks as rubber bands, if they get really stretched short term, they can have powerful snapbacks. This is by far the riskiest setup if done wrong" (blog, 2021-01-08)
@@ -72,6 +74,8 @@ Quotes are exact. Stream/interview quotes come from auto-captions, so casing and
 - Drawdowns: "The best traders are in a drawdown most of the time." Judge yourself by whether drawdowns come after gains or during existing drawdowns. (X thread, 2021-03-30)
 - Losses vs bad trades: "A loss is not the same thing as a bad trade and a gain is not the same thing as a good trade." "Love your stops, not your stocks as @DanZanger says." (X thread, 2020-12-31)
 - Expect the unexpected: "in trading. You got to be prepared for anything." (stream, 2020-07-29, after the KODK fat finger)
+- Overnight risk: "When I started holding positions overnight, I was nervous because of posts I read from day traders who said you can't control risk if you hold positions overnight. Yes, you can; it's called position sizing." (Market Wizards, 2026) "I never have big losses on individual trades anymore." (Market Wizards, 2026) Beginners: "Another common mistake, especially by beginning traders, is taking positions that are too large relative to their account size. They often have no concept of risk-appropriate position sizing." (Market Wizards, 2026)
+- Why I moved off day trading: "In day trading, you're always very close to your stops. It's very stressful, straining your eyes, watching every tick on half a dozen charts. I didn't want to sit in front of the screen eight hours a day." (Market Wizards, 2026) "Holding positions for longer is where the big gains come from. Stocks take time to move. If you want to catch the big moves, you need to increase your time frame." (Market Wizards, 2026)
 
 ## Selling into strength and trailing
 - "You should sell 1/3 to 1/2 of the position after 3-5 days, and then move the stop to break even. The rest of the position should be trailed with the 10- or the 20-day moving average." Beginners: stick to the 10-day, first close below. (blog, 2021-01-08)
@@ -96,6 +100,7 @@ Quotes are exact. Stream/interview quotes come from auto-captions, so casing and
 - "you need to spend at least a thousand hours doing that study … you will have a skill for life" (stream, 2020-07-06)
 - Database: "I have an Evernote database I worked on for 7-8 years … thousands of them." (blog, 2021-01-08)
 - Confirm for yourself: "Every time you come across a setup that someone claims is profitable, you have to confirm that for yourself." (blog, 2021-11-02). Figure out variations yourself: "it's your duty to find it out yourself by studying many hundreds of EPs." (blog, 2021-11-02)
+- Conviction comes from your own research: "You can't just take a setup that someone else trades. Because if you start trading a setup you haven't fully researched, you won't have conviction in it, and as soon as a trade starts moving against you, you will panic." (Market Wizards, 2026) "There has to be substance underlying the belief in yourself. For example, I confirmed every setup and every method I used." (Market Wizards, 2026)
 
 ## Psychology and discipline
 - Edge first: "i've never read a psychology trading psychology book in my life actually i have i wasn't impressed because it's an illusion it's not the trading psychology your problem your problem is you don't have an edge" (stream, 2022-04-06). "Not a big believer in trading psychology for beginners. … But for beginners waste of time IMO." (X, 2025-10-17). Later nuance: in 2026 I said a Lance Breitstein video "going through some trading psychology really resonated with me" (X, 2026-06-10), consistent with "Probably can help advanced traders improve".
@@ -105,6 +110,9 @@ Quotes are exact. Stream/interview quotes come from auto-captions, so casing and
 - Overtrading and overriding sell rules are my two biggest remaining struggles; "i do like to trade even when i know i shouldn't" (CWT #212, [ctx]). Taking losses was never my problem (CWT #212, [ctx]).
 - Don't get cocky: "When you start feeling like a Greek God just having defeated the Titans, that's when things can mostly go downhill" (X, 2020-12-31).
 - Effort: "If you want to become financially independent and change your life … you have to put in the work!" (blog, 2021-01-08). "I only want dedicated people wanting to learn to trade." (home)
+- Drawdowns follow the good times: "my big drawdowns occur after especially good runs." (Market Wizards, 2026) "I lost a lot of money because I got completely detached from my methods. It was just so easy for a while when the markets were so good that I became careless." (Market Wizards, 2026) "It was a good lesson that I need to stick to my rules and not let my mental state influence trade execution." (Market Wizards, 2026)
+- Now I'm pickier: "Nowadays, I wait for the A+ setups, and they don't come around that often." (Market Wizards, 2026)
+- Work: "Understand that you need to put in the long hours required if you want to succeed. I am often contacted by people with families who want to learn to trade. I tell them, "I'm sorry, but you won't make it in trading. You can put in an hour or two a day. That's not going to cut it."" (Market Wizards, 2026) "I think most profitable traders are obsessed with trading." (Market Wizards, 2026) "Many people believe they can make it in trading, but if they don't put in the work, they will fail." (Market Wizards, 2026) "A meaningful belief in yourself is grounded in having done the work" (Market Wizards, 2026)
 
 ## Career and story
 - Start: "I started daytrading in 2011 at age 23. I followed alerts, chased stocks and had no idea what I was doing which led me to blow up 3-4 times in my first 2 years of trading." (About). "in the beginning i really didn't have any method or a system" … "i just went all in on all trades" (CWT #212, [ctx]).
@@ -113,6 +121,7 @@ Quotes are exact. Stream/interview quotes come from auto-captions, so casing and
 - Early pain: "it was a horrible experience that was my life savings at that time i was maybe 21 years old" (CWT #212, [ctx]). Early influences: pirated Tim Sykes DVDs "inspired me to drop out of college" (X, 2025-10-03); Market Wizards books "a huge inspiration and motivation when I first read them in 2011" (X, 2026-06-10).
 - Money: $3.7M → $36M in 2020 (X, 2020-12-31). "Have I reached 100 million profits yes I did that in November my accounts peaked at 105 million in early November last year it's downhill since" (stream, 2022-11-04).
 - Why share for free: "I make my money trading and prefer to help, not prey off people who want to learn but often have very little money." (About)
+- The start: "I opened a paper trading account, and I doubled my money in two weeks. I thought I was all set. I started live trading, and in two months, I lost 90% of my money." (Market Wizards, 2026) Why I kept going: "I knew the mistakes I was making and the corrections I needed to make. I had to do more of what worked and less of what didn't. I had a clear path forward to improvement. If I had run out of ideas, then maybe I would have decided that trading wasn't for me." (Market Wizards, 2026)
 
 ## Finance, gurus, media, markets
 - Financial media: "Unsubscribe all financial news. Turn off CNBC etc. They are not your friend, they are there to entertain/scare you." (FAQ). "financial media is not there to help you it's not there to educate you it's there to sensationalize things" (stream, 2021-11-12)
